@@ -18,7 +18,7 @@ export default async function PokemonPage({ params }: { params: Promise<{ name: 
 
   return (
     <main>
-      <Link href="/pokemon">← Retour à la liste</Link>
+      <Link href="/">← Retour à la liste</Link>
 
       <h1>
        <p>id : {pokemon.id} </p>
