@@ -1,9 +1,9 @@
-import Pokemon from '../src/components/Pokemon'
+import Pokemon from '@/src/components/Pokemon'
 
 export default function Home() {
   return (
     <main>
-      <Pokemon/>
+      <Pokemon />
     </main>
   )
 }
