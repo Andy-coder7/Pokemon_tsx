@@ -32,6 +32,9 @@ export default async function PokemonPage({ params }: { params: Promise<{ name: 
         URL de l'API :{' '}
         <a href={apiUrl}>{apiUrl}</a>
       </p>
+
+      <img src={`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${pokemon.id}.png`} alt={name} />
+
     </main>
   )
 }
