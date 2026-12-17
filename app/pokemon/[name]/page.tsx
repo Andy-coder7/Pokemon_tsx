@@ -18,23 +18,23 @@ export default async function PokemonPage({ params }: { params: Promise<{ name: 
 
   return (
     <main>
-      <Link href="/">← Retour à la liste</Link>
-
+      <Link href="/" className='pokemon-search'>← Retour à la liste</Link>
+      <div className='pokemon-card'>
       <h1>
-       <p>id : {pokemon.id} </p>
-        <p>nom : {pokemon.name} </p>
+       <p className='pokemon-name'>id : {pokemon.id} </p>
+        <p className='pokemon-name'>nom : {pokemon.name} </p>
       </h1>
 
-      <p>Taille : {pokemon.height / 10} m</p>
-      <p>Poids : {pokemon.weight / 10} kg</p>
+      <p className='pokemon-name'>Taille : {pokemon.height / 10} m</p>
+      <p className='pokemon-name'>Poids : {pokemon.weight / 10} kg</p>
 
-      <p>
+      <p className='pokemon-name'>
         URL de l'API :{' '}
         <a href={apiUrl}>{apiUrl}</a>
       </p>
 
       <img src={`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${pokemon.id}.png`} alt={name} />
-
+      </div>
     </main>
   )
 }
